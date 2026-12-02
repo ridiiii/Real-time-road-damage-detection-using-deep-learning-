@@ -4,6 +4,6 @@ opencv-python-headless
 numpy
 pandas
 Pillow
-torch
+torch 
 torchvision
 imageio
