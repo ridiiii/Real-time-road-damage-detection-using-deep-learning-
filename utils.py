@@ -4,7 +4,7 @@ import tempfile
 import imageio
 import os
 
-model = YOLO("best.pt")
+model = YOLO("best.pt") 
 
 
 def detect_image(image):
