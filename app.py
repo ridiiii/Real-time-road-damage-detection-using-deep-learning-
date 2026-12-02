@@ -5,7 +5,7 @@ from utils import detect_image, detect_video
 # Page configuration
 st.set_page_config(
     page_title="AI Road Inspection System",
-    page_icon="🚧",
+    page_icon="🚧", 
     layout="wide"
 )
 
