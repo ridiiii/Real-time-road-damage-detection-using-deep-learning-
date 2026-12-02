@@ -6,5 +6,5 @@ YOLOv8 → Best performance (mAP@0.5 ≈ 0.81)
 YOLOv10 → Competitive performance
 RT-DETR → Transformer-based detection
 
-Final Model Used: YOLOv8 (highest accuracy and stability)
+Final Model Used: YOLOv8 (highest accuracy and stability) 
 
